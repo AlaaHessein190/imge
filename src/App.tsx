@@ -261,11 +261,7 @@ export default function App() {
         </div>
       </main>
 
-      <footer className="mt-20 border-t border-zinc-100 py-12 text-center">
-        <p className="text-xs font-medium text-zinc-400">
-          Built for Senior Frontend Engineering Challenge • 2026
-        </p>
-      </footer>
+    
     </div>
   );
 }
